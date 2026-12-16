@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15 16:22:31",
+ "generated_at": "2026-12-16 16:21:07",
  "formula": "GATE = Z50>=1.31 AND BBW>=175 (decision ON/OFF). REGIMEN_Z50 = pctE(Z50) en zonas con veto VIX (pctE>=0.67 -> cap 50). Zonas ROJA<=20/VERDE>=80. Es el percentil de Z50 bucketizado, NO un composite: identico al dial Z50 salvo el veto (~5% dias).",
  "apr": "REGIMEN_Z50 (ex-COCKPIT) certificado 2026-07-14 tras estudio zigzag: score = pctE(Z50) solo (SMA7p retirado, causaba 88% del zigzag sin dinero). r_day +0.267, LOYO 5/6, bootL50 [+0.128,+0.379] SIG, drop-top3 MANTIENE; caveat 2022 -0.38",
- "n_days": 1749,
+ "n_days": 1750,
  "thresholds": {
   "gate_z50": 1.31,
   "gate_z50_conviccion": 1.6,
@@ -12,57 +12,57 @@
   "vix_veto_pct": 67.0
  },
  "latest": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "zone": "NO OPERAR",
-  "pct": 4.2,
+  "pct": 3.5,
   "gate": {
    "status": "CERRADO",
    "operable": "NO",
-   "z50": -2.0587,
-   "z50_pct": 4.2,
-   "bbw": 578.7,
+   "z50": -2.2568,
+   "z50_pct": 3.5,
+   "bbw": 630.1,
    "bbw_pass": true
   },
   "dials": {
    "Z50": {
-    "date": "2026-12-14",
-    "value": -2.0587,
+    "date": "2026-12-15",
+    "value": -2.2568,
     "stale_busdays": 1,
     "warn": false,
-    "pct": 4.2
+    "pct": 3.5
    },
    "BBW": {
-    "date": "2026-12-14",
-    "value": 578.6716,
+    "date": "2026-12-15",
+    "value": 630.119,
     "stale_busdays": 1,
     "warn": false,
     "pass": true
    },
    "SMA7P": {
-    "date": "2026-12-14",
-    "value": -2.4735,
+    "date": "2026-12-15",
+    "value": -2.9646,
     "stale_busdays": 1,
     "warn": false,
-    "pct": 4.3
+    "pct": 2.6
    },
    "RADAR": {
-    "date": "2026-12-15",
-    "value": 16.3418,
+    "date": "2026-12-16",
+    "value": 17.4326,
     "stale_busdays": 0,
     "warn": false,
     "semaforo": "ROJO",
     "label": "viento IV - informativo, NO dinero"
    },
    "VIX": {
-    "date": "2026-12-15",
-    "value": 22.72,
+    "date": "2026-12-16",
+    "value": 24.64,
     "stale_busdays": 0,
     "warn": false,
-    "pct": 75.2
+    "pct": 81.1
    }
   },
   "regime_z50": {
-   "score_pct": 4.2,
+   "score_pct": 3.5,
    "zone": "ROJA",
    "veto_vix": true,
    "reason": ""
@@ -2068,7 +2068,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "score_pct": [
    null,
@@ -4069,7 +4070,8 @@
    10.98,
    4.16,
    5.66,
-   4.15
+   4.15,
+   3.5
   ],
   "z50": [
    -1.349,
@@ -6070,7 +6072,8 @@
    -1.247,
    -2.058,
    -1.858,
-   -2.059
+   -2.059,
+   -2.257
   ],
   "sma7p": [
    1.993,
@@ -8071,7 +8074,8 @@
    -0.858,
    -3.071,
    -2.157,
-   -2.474
+   -2.474,
+   -2.965
   ],
   "radar": [
    null,
@@ -10072,7 +10076,8 @@
    26.5,
    12.0,
    7.6,
-   22.1
+   22.1,
+   14.0
   ],
   "spx": [
    2510.03,
@@ -12073,7 +12078,8 @@
    7258.07,
    7046.57,
    7066.17,
-   6984.58
+   6984.58,
+   6893.46
   ],
   "gate_on": [
    false,
@@ -14032,6 +14038,7 @@
    true,
    true,
    true,
+   false,
    false,
    false,
    false,
